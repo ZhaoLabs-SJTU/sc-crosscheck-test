@@ -4,6 +4,7 @@
 [![Python](https://img.shields.io/badge/Python-3.6+-green?style=for-the-badge&logo=python)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Linux-lightgrey?style=for-the-badge&logo=linux)](https://github.com/ZhaoLabs-SJTU/sc-crosscheck-test)
 [![Version](https://img.shields.io/badge/Version-v2.1-brightgreen?style=for-the-badge)](https://github.com/ZhaoLabs-SJTU/sc-crosscheck-test)
+[![CI](https://github.com/ZhaoLabs-SJTU/sc-crosscheck-test/actions/workflows/ci.yml/badge.svg)](https://github.com/ZhaoLabs-SJTU/sc-crosscheck-test/actions/workflows/ci.yml)
 
 > 🎯 当两个分析人员对同一批单细胞数据独立运行下游分析后，快速核查两个路径下同名样本的 filter_matrix 三联文件是否对应一致，排除样本错配风险。
 
